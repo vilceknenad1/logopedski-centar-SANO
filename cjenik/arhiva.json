@@ -1,6 +1,14 @@
 [
  {
   "vrsta": "proizvodi",
+  "broj": 55,
+  "datum": "2026-12-16",
+  "vrijeme": "16-35",
+  "csv": "Internetska-trgovina_Ozaljska-13-10000-Zagreb_WEB1_0055_2026-12-16_16-35.csv",
+  "xml": "Internetska-trgovina_Ozaljska-13-10000-Zagreb_WEB1_0055_2026-12-16_16-35.xml"
+ },
+ {
+  "vrsta": "proizvodi",
   "broj": 54,
   "datum": "2026-12-16",
   "vrijeme": "01-39",
