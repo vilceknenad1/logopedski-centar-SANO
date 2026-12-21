@@ -1,6 +1,14 @@
 [
  {
   "vrsta": "proizvodi",
+  "broj": 60,
+  "datum": "2026-12-21",
+  "vrijeme": "13-14",
+  "csv": "Internetska-trgovina_Ozaljska-13-10000-Zagreb_WEB1_0060_2026-12-21_13-14.csv",
+  "xml": "Internetska-trgovina_Ozaljska-13-10000-Zagreb_WEB1_0060_2026-12-21_13-14.xml"
+ },
+ {
+  "vrsta": "proizvodi",
   "broj": 59,
   "datum": "2026-12-20",
   "vrijeme": "11-21",
@@ -238,14 +246,6 @@
   "vrijeme": "14-29",
   "csv": "Internetska-trgovina_Ozaljska-13-10000-Zagreb_WEB1_0030_2026-11-20_14-29.csv",
   "xml": "Internetska-trgovina_Ozaljska-13-10000-Zagreb_WEB1_0030_2026-11-20_14-29.xml"
- },
- {
-  "vrsta": "proizvodi",
-  "broj": 29,
-  "datum": "2026-11-19",
-  "vrijeme": "14-46",
-  "csv": "Internetska-trgovina_Ozaljska-13-10000-Zagreb_WEB1_0029_2026-11-19_14-46.csv",
-  "xml": "Internetska-trgovina_Ozaljska-13-10000-Zagreb_WEB1_0029_2026-11-19_14-46.xml"
  },
  {
   "vrsta": "usluge",
