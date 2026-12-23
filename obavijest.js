@@ -1,5 +1,5 @@
 /* Logopedski centar SANO · nenametljiva obavijest o novom materijalu
-   Pojavljuje se jednom, nakon ~25 s provedenih na stranici (zbraja se kroz
+   Pojavljuje se jednom, nakon ~10 s provedenih na stranici (zbraja se kroz
    stranice u istom posjetu), ne na stranici Materijali, ne dok je otvoren
    banner kolačića. Zatvaranjem ili klikom više se ne prikazuje.
    Za novu obavijest promijenite ID, tekst, sliku i DO (datum isteka). */
@@ -7,7 +7,7 @@
   'use strict';
   var ID = 'gpp-2026-12';
   var DO = '2027-02-01';           // nakon ovog datuma obavijest se više ne prikazuje
-  var SEK = 25;                      // sekunde na stranici prije prikaza
+  var SEK = 10;                      // sekunde na stranici prije prikaza
   var LINK = 'materijali.html#grad-pun-prica';
   var SLIKA = 'images/materijali/grad-pun-prica-logopedska-vjezbenica-400.webp';
 
