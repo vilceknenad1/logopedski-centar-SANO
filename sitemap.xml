@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.logopedski-centar-sano.com/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image><image:loc>https://www.logopedski-centar-sano.com/images/materijali/jezicna-penjalica-logo.webp</image:loc><image:title>Jezična penjalica · logopedski materijali za poticanje jezično-govornog razvoja djece</image:title></image:image>
@@ -49,14 +49,15 @@
   </url>
   <url>
     <loc>https://www.logopedski-centar-sano.com/materijali.html</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://www.logopedski-centar-sano.com/images/ostalo/sano-logo.webp</image:loc><image:title>Logopedski centar SANO</image:title></image:image>
+    <image:image><image:loc>https://www.logopedski-centar-sano.com/images/materijali/grad-pun-prica-logopedska-vjezbenica-1055.webp</image:loc><image:title>Grad pun priča · logopedska vježbenica za razvoj čitanja i razumijevanja pročitanoga</image:title></image:image>
   </url>
   <url>
     <loc>https://www.logopedski-centar-sano.com/cjenik.html</loc>
-    <lastmod>2026-10-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
     <image:image><image:loc>https://www.logopedski-centar-sano.com/images/ostalo/sano-logo.webp</image:loc><image:title>Logopedski centar SANO</image:title></image:image>

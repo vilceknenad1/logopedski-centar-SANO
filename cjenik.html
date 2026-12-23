@@ -26,6 +26,7 @@
 <meta name="twitter:image:alt" content="Kutija logopedskih kartica Jezična penjalica">
 <!-- TODO(analitika): ovdje dodajte GA4 skriptu i meta oznaku za Google Search Console kad dobijete ID-eve. -->
 <script src="./kolacici.js"></script>
+<script src="./obavijest.js" defer></script>
 <script src="./support.js"></script>
 </head>
 <body>
@@ -216,7 +217,7 @@ class Component extends DCLogic {
     const hrDat = s => { const [y, m, d] = s.split('-'); return +d + '. ' + +m + '. ' + y + '.'; };
     const d = this.state.data;
     const usluge = d ? d.usluge.map(u => ({ naziv: u.naziv, opis: u.opis || '', cijena: eur(u.cijena), sidrena: eur(u.sidrena) })) : [];
-    const proizvodi = d ? d.proizvodi.map(p => ({ naziv: p.naziv, opis: p.izdanje, cijena: eur(p.cijena), sidrena: eur(p.sidrena), link: p.poveznica })) : [];
+    const proizvodi = d ? d.proizvodi.map(p => ({ naziv: p.naziv, opis: p.izdanje + (p.datum_sidrene ? ' · u prodaji od ' + p.datum_sidrene.split('-').reverse().map(Number).join('. ') + '.; cijena na dan prvog uvrštenja u prodaju' : ''), cijena: eur(p.cijena), sidrena: eur(p.sidrena), link: p.poveznica })) : [];
     const arhiva = this.state.arhiva.map(a => ({
       label: (a.vrsta === 'usluge' ? 'Usluge' : 'Proizvodi') + ' · ' + hrDat(a.datum) + ' u ' + a.vrijeme.replace('-', ':') + ' · objava br. ' + a.broj,
       csv: 'cjenik/arhiva/' + a.csv, xml: 'cjenik/arhiva/' + a.xml,

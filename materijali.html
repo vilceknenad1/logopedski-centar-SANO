@@ -43,6 +43,8 @@
   #shop-grid>*:nth-child(-n+2) [data-shop-media]{height:320px}
   @media (max-width:1080px){#shop-grid{grid-template-columns:repeat(2,minmax(0,1fr))}#shop-grid>*:nth-child(-n+2){grid-column:span 1}#shop-grid>*:nth-child(-n+2) [data-shop-media]{height:240px}}
   @media (max-width:620px){#shop-grid{grid-template-columns:1fr}}
+  #gpp-more summary::-webkit-details-marker{display:none}
+  @media (max-width:860px){#gpp-card{grid-template-columns:1fr!important;padding:28px!important;gap:28px!important;border-radius:40px 40px 40px 14px!important}#gpp-media{position:static!important;max-width:360px;margin:0 auto}}
   h1,h2,h3{font-family:'Lora',Georgia,serif;color:#2f3945;line-height:1.15;letter-spacing:-0.01em}
   @keyframes waPulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,0.45)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
   .wa-fab{position:fixed;right:0;bottom:118px;z-index:80;display:flex;align-items:center;text-decoration:none;background:#25d366;color:#fff;height:52px;padding:0 12px;border-radius:26px 0 0 26px;box-shadow:0 6px 18px rgba(20,60,40,0.28);overflow:hidden;transition:padding .38s cubic-bezier(.22,.61,.36,1),box-shadow .3s,background .2s}
@@ -105,7 +107,39 @@ button[style*="padding: 0"],button[style*="padding:0"]{position:relative}button[
   </div>
 </section>
 
-<section style="padding:96px 24px;background:#fff">
+
+<section id="grad-pun-prica" style="padding:96px 24px 32px;background:#fff">
+  <div style="max-width:1200px;margin:0 auto">
+    <div data-reveal id="gpp-card" style="background:#FBF7F0;border:1px solid #eceee6;border-radius:64px 64px 64px 14px;box-shadow:0 16px 40px rgba(90,110,70,0.10);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;padding:48px;align-items:start">
+      <div id="gpp-media" style="position:sticky;top:110px">
+        <img src="images/materijali/grad-pun-prica-logopedska-vjezbenica-800.webp" srcset="images/materijali/grad-pun-prica-logopedska-vjezbenica-400.webp 400w, images/materijali/grad-pun-prica-logopedska-vjezbenica-800.webp 800w, images/materijali/grad-pun-prica-logopedska-vjezbenica-1055.webp 1055w" sizes="(max-width: 860px) 90vw, 440px" width="1055" height="1490" alt="Naslovnica vježbenice Grad pun priča: četvero djece šeće gradom pokraj knjižnice" style="width:100%;height:auto;display:block;border-radius:14px;box-shadow:0 18px 40px rgba(60,50,30,0.18)">
+      </div>
+      <div style="min-width:0">
+        <span style="display:inline-block;background:#F1E7D6;color:#42280a;font-weight:800;font-size:12px;letter-spacing:0.09em;text-transform:uppercase;padding:4px 12px;border-radius:6px">Novo · Digitalno izdanje</span>
+        <h2 style="font-size:clamp(32px,4vw,46px);font-weight:900;margin:16px 0 8px;color:#2f3945">Grad pun priča</h2>
+        <p style="font-size:19px;line-height:1.5;font-weight:700;color:#5f6455;margin:0">Logopedska vježbenica za razvoj tehnike čitanja, razumijevanja pročitanoga te jezičnih vještina koje podupiru razvoj čitanja</p>
+        <p style="font-size:16px;font-weight:700;color:#0f7c8c;margin:8px 0 0">Za učenike nižih razreda osnovne škole</p>
+        <p style="font-size:17px;line-height:1.7;color:#4b5563;margin:16px 0 0;text-wrap:pretty;margin-top:24px">Vježbenica „Grad pun priča” kroz dogodovštine djece u gradu donosi priče povezane sa zadatcima za razvoj brzine i točnosti čitanja te razumijevanja pročitanoga, uz unaprjeđenje jezičnih vještina koje podupiru čitanje.</p>
+        <div style="display:flex;flex-wrap:wrap;align-items:center;gap:16px 24px;margin-top:28px;padding:20px 24px;background:#fff;border:1px solid #eceee6;border-radius:18px">
+          <span style="display:flex;flex-direction:column;gap:4px">
+            <span style="font-family:'Lora',Georgia,serif;font-size:32px;font-weight:700;color:#2f3945;line-height:1">20,00 €</span>
+            <span style="font-size:12px;font-weight:600;color:#8a8d80">Cijena na dan prvog uvrštenja u prodaju, 14. 12. 2026.: 20,00 €</span>
+          </span>
+          <a href="https://payhip.com/b/JjYAc" target="_blank" rel="noopener" style="margin-left:auto;display:inline-flex;align-items:center;gap:8px;padding:16px 28px;border-radius:12px;background:#12909f;color:#fff;font-weight:800;font-size:16px;box-shadow:0 8px 20px rgba(30,166,182,0.28)" style-hover="background:#16899a">Naruči <span>→</span></a>
+        </div>
+        <span style="display:block;margin-top:12px;font-size:14px;color:#8a8d80">Format: digitalni PDF za ispis. Kupnjom dobivate digitalnu datoteku, bez dostave tiskanog primjerka.</span>
+        <details id="gpp-more" style="margin-top:28px;border-top:1px solid #eceee6;padding-top:20px">
+          <summary style="cursor:pointer;font-weight:800;font-size:17px;color:#0f7c8c;list-style:none">Što sve vježbenica uvježbava? <span aria-hidden="true">↓</span></summary>
+          <p style="font-size:17px;line-height:1.7;color:#4b5563;margin:16px 0 0;text-wrap:pretty">Zadatci uključuju traženje pseudoriječi, prepoznavanje fonoloških i ortografskih pogrešaka u riječima, čitanje negramatičnih rečenica, pronalaženje riječi unutar drugih riječi te razdvajanje spojenih nizova. Time usmjeravaju pozornost na točno dekodiranje. Čitanje s uputnicima potiče predviđanje prema kontekstu radi lakšeg čitanja funkcionalnih riječi.</p><p style="font-size:17px;line-height:1.7;color:#4b5563;margin:16px 0 0;text-wrap:pretty">Fonološka svjesnost uvježbava se imenovanjem, razvrstavanjem prema fonološkim kriterijima, dodavanjem i izostavljanjem glasova u riječima. Čitanje lista riječi, njihovih oblika i značenjski povezanih riječi te traženje uljeza povezuju fonološku i semantičku obradu. Uključeni su i zadatci pamćenja riječi i baratanja njima prema uputi.</p><p style="font-size:17px;line-height:1.7;color:#4b5563;margin:16px 0 0;text-wrap:pretty">Rječničko znanje produbljuje se upoznavanjem različitih značenja jednako napisanih riječi, prenesenih značenja, frazema i veza među riječima. Gramatički zadatci obuhvaćaju prijedloge, odgovarajuće oblike imenica i tvorbu riječi, uz posebnu pozornost glagolima s predmetkom i promjenama njihova značenja.</p><p style="font-size:17px;line-height:1.7;color:#4b5563;margin:16px 0 0;text-wrap:pretty">Razumijevanje pročitanoga započinje predviđanjem sadržaja prema naslovu i ilustraciji, aktiviranjem prethodnoga znanja te oblikovanjem pitanja prije čitanja. Slaganje i povezivanje rečenica, dopunjavanje teksta te uspoređivanje ilustracije i teksta potiču povezivanje informacija i izgradnju mentalnoga modela teksta.</p><p style="font-size:17px;line-height:1.7;color:#4b5563;margin:16px 0 0;text-wrap:pretty">Nakon čitanja dijete pronalazi informacije, odgovara na pitanja i potkrepljuje odgovore dijelovima priče. Procjenjivanjem točnosti tvrdnji, bojenjem prema tekstu te uočavanjem pogrešaka i nepravilnoga redoslijeda rečenica prati vlastito razumijevanje. Pitanja o neizravno navedenim informacijama i dopunjavanje teksta rečenicama potiču inferencijalno zaključivanje, sažimanje i sastavljanje teksta.</p>
+          <p style="font-size:17px;line-height:1.7;color:#4b5563;margin:16px 0 0;text-wrap:pretty;font-weight:700;color:#2f3945">Uživajte i zabavite se uz pustolovine Mile, Noe, Tina i Filipa!</p>
+          <p style="font-size:17px;line-height:1.7;color:#4b5563;margin:16px 0 0;text-wrap:pretty">Vježbenica se može koristiti u logopedskom radu i za dodatno vježbanje uz podršku odrasle osobe.</p>
+        </details>
+        <p style="font-size:15px;line-height:1.6;color:#5f6455;margin:24px 0 0">Autorica: <a href="ana-bilic-topic.html" style="font-weight:700">Ana Bilić Topić, mag. logoped.</a><br>Logopedski centar SANO · Jezična penjalica</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section style="padding:64px 24px 96px;background:#fff">
   <div style="max-width:1200px;margin:0 auto">
     <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-bottom:40px">
       <sc-for list="{{ catTabs }}" as="t" hint-placeholder-count="6">
@@ -130,7 +164,7 @@ button[style*="padding: 0"],button[style*="padding:0"]{position:relative}button[
                 <span style="font-weight:800;color:#5f6455">{{ p.price }}</span>
                 <span style="font-size:12px;color:#a2a698">{{ p.ship }}</span>
               </span>
-              <span style="font-size:12px;font-weight:600;color:#8a8d80">Cijena na 10. 9. 2026.: {{ p.anchor }}</span>
+              <span style="font-size:12px;font-weight:600;color:#8a8d80">{{ p.anchorText }}</span>
             </div>
             <span style="display:flex;align-items:center;gap:8px;margin-top:16px;padding-top:12px;border-top:1px solid #f2f2ec;font-size:12px;font-weight:700;color:#9aa08e"><span style="color:#e2953a;font-size:12px">★</span>{{ p.trust }}</span>
           </div>
@@ -203,6 +237,7 @@ class Component extends DCLogic {
   renderVals() {
     const P = 'https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/';
     const raw = [
+      ['VJEŽBENICA','Grad pun priča','Digitalno izdanje','20 €','images/materijali/grad-pun-prica-logopedska-vjezbenica-800.webp','JjYAc','NOVO','20 €','Cijena na dan prvog uvrštenja u prodaju, 14. 12. 2026.: 20,00 €'],
       ['KARTICE','Kartice – Moje prve rečenice','Tiskano izdanje','30 €','o_1jok4glthkmcppp1fiu1mbn1urdh.jpg','67uZr',null,'30 €'],
       ['JEZIČNA PENJALICA','Zamjenice','Tiskana verzija','30 €','o_1jok6368arkd39412tu19hs8c7h.jpg','lfLPm',null,'30 €'],
       ['JEZIČNA PENJALICA','Zamjenice','Digitalna verzija','25 €','o_1job7g5oj16eepar6td1j6f1t7s1a.jpg','FzdBE',null,'25 €'],
@@ -218,11 +253,12 @@ class Component extends DCLogic {
       ['SET','Početno čitanje i pisanje + Predmat. 5–7','Digitalni set','34 €','o_1jolepr5r16uv1113b771jim7iq7.jpg','GKMzf','SET','34 €'],
       ['SET','Sve vježbenice – Početno + Predmat. 3–5 i 5–7','Digitalni set','45 €','o_1joka922r12n5gj41o9g5mjcen7.png','L9XzU','SET','45 €'],
     ];
-    const shop = raw.map(([cat, name, variant, price, img, slug, bt, anchor]) => {
+    const shop = raw.map(([cat, name, variant, price, img, slug, bt, anchor, anchorText]) => {
       const digital = /[Dd]igital/.test(variant);
       return {
         cat, name, variant, price, anchor,
-        img: P + img,
+        img: /^images\//.test(img) ? img : P + img,
+        anchorText: anchorText || ('Cijena na 10. 9. 2026.: ' + anchor),
         link: 'https://payhip.com/b/' + slug,
         badge: !!bt, badgeText: bt || '',
         ship: digital ? '· bez poštarine' : '· + 5 € poštarina',
@@ -262,6 +298,41 @@ class Component extends DCLogic {
      "item": "https://www.logopedski-centar-sano.com/materijali.html"
     }
    ]
+  },
+  {
+   "@type": "Product",
+   "@id": "https://www.logopedski-centar-sano.com/materijali.html#grad-pun-prica",
+   "name": "Grad pun priča (Digitalno izdanje)",
+   "description": "Logopedska vježbenica za razvoj tehnike čitanja, razumijevanja pročitanoga te jezičnih vještina koje podupiru razvoj čitanja. Za učenike nižih razreda osnovne škole. Digitalni PDF za ispis.",
+   "image": "https://www.logopedski-centar-sano.com/images/materijali/grad-pun-prica-logopedska-vjezbenica-1055.webp",
+   "brand": {
+    "@type": "Brand",
+    "name": "Jezična penjalica"
+   },
+   "author": {
+    "@type": "Person",
+    "name": "Ana Bilić Topić",
+    "url": "https://www.logopedski-centar-sano.com/ana-bilic-topic.html"
+   },
+   "manufacturer": {
+    "@id": "https://www.logopedski-centar-sano.com/#organizacija"
+   },
+   "category": "Logopedski materijali",
+   "audience": {
+    "@type": "EducationalAudience",
+    "educationalRole": "student",
+    "audienceType": "Učenici nižih razreda osnovne škole"
+   },
+   "offers": {
+    "@type": "Offer",
+    "url": "https://payhip.com/b/JjYAc",
+    "price": "20.00",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/OnlineOnly",
+    "seller": {
+     "@id": "https://www.logopedski-centar-sano.com/#organizacija"
+    }
+   }
   },
   {
    "@type": "WebPage",

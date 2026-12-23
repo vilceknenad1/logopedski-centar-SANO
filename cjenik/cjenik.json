@@ -81,6 +81,20 @@
  ],
  "proizvodi": [
   {
+   "sifra": "JjYAc",
+   "naziv": "Grad pun priča",
+   "kategorija": "Vježbenica",
+   "izdanje": "Digitalno izdanje",
+   "marka": "Jezična penjalica",
+   "jedinica_mjere": "kom",
+   "cijena": 20,
+   "sidrena": 20,
+   "datum_sidrene": "2026-12-14",
+   "barkod": "",
+   "dostupnost": "dostupno",
+   "poveznica": "https://payhip.com/b/JjYAc"
+  },
+  {
    "sifra": "67uZr",
    "naziv": "Kartice – Moje prve rečenice",
    "kategorija": "Kartice",

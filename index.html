@@ -36,6 +36,7 @@
 <link rel="preload" as="script" href="vendor/react-dom.production.min.js">
 <script>window.__resources={"https://unpkg.com/react@18.3.1/umd/react.production.min.js":"vendor/react.production.min.js","https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js":"vendor/react-dom.production.min.js"};</script>
 <script src="./kolacici.js"></script>
+<script src="./obavijest.js" defer></script>
 <script src="./support.js" defer></script>
 </head>
 <body>
@@ -1963,12 +1964,12 @@ Rad se odvija u malim skupinama kroz 8 susreta, tijekom kojih djeca kroz igru i 
     </div>
     <div id="mat-hint" aria-hidden="true" style="display:none;align-items:center;justify-content:flex-end;gap:8px;margin:24px 0 0;font-size:14px;font-weight:700;color:#0f7c8c">Povucite za ostale <span style="font-size:18px">→</span></div>
     <div id="mat-ostalo" data-reveal="" data-g12="" style="margin-top:32px;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:24px;align-items:stretch">
-      <a href="materijali.html" style="grid-column:span 4;min-width:0;background:#fff;border-radius:28px 28px 28px 8px;overflow:hidden;display:flex;flex-direction:column;color:#132A44;box-shadow:0 1px 2px rgba(20,70,80,0.04),0 14px 36px rgba(20,70,80,0.07);transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s" style-hover="transform:translateY(-4px);box-shadow:0 1px 2px rgba(20,70,80,0.04),0 26px 52px rgba(20,70,80,0.13)">
-        <span style="position:relative;display:block;overflow:hidden;aspect-ratio:4 / 3;min-height:0;background:#DDF1F3"><img src="https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1jpmrg44njn21q4vk77c4oipg1f.jpg" alt="Temelji za školu – set vježbenica" loading="lazy" decoding="async" style="position:absolute;inset:28px;width:calc(100% - 56px);height:calc(100% - 56px);object-fit:contain;display:block;filter:drop-shadow(0 12px 18px rgba(30,50,60,0.14))"></span>
+      <a href="materijali.html#grad-pun-prica" style="grid-column:span 4;min-width:0;background:#fff;border-radius:28px 28px 28px 8px;overflow:hidden;display:flex;flex-direction:column;color:#132A44;box-shadow:0 1px 2px rgba(20,70,80,0.04),0 14px 36px rgba(20,70,80,0.07);transition:transform .35s cubic-bezier(.22,1,.36,1),box-shadow .35s" style-hover="transform:translateY(-4px);box-shadow:0 1px 2px rgba(20,70,80,0.04),0 26px 52px rgba(20,70,80,0.13)">
+        <span style="position:relative;display:block;overflow:hidden;aspect-ratio:4 / 3;min-height:0;background:#F6EEDF"><img src="images/materijali/grad-pun-prica-logopedska-vjezbenica-400.webp" srcset="images/materijali/grad-pun-prica-logopedska-vjezbenica-400.webp 400w, images/materijali/grad-pun-prica-logopedska-vjezbenica-800.webp 800w" sizes="(max-width: 860px) 60vw, 300px" width="1055" height="1490" alt="Naslovnica vježbenice Grad pun priča" loading="lazy" decoding="async" style="position:absolute;inset:28px;width:calc(100% - 56px);height:calc(100% - 56px);object-fit:contain;display:block;filter:drop-shadow(0 12px 18px rgba(30,50,60,0.14))"><span style="position:absolute;top:16px;right:16px;z-index:2;background:#F1E7D6;color:#42280a;font-weight:800;font-size:12px;letter-spacing:0.09em;text-transform:uppercase;padding:4px 12px;border-radius:6px">Novo</span></span>
         <span style="display:flex;flex-direction:column;gap:8px;padding:24px 28px 0;flex:1">
-          <span style="font-size:12px;font-weight:800;letter-spacing:0.16em;text-transform:uppercase;color:#B07A28">Set</span>
-          <span style="font-size:20px;font-weight:700;line-height:1.25;color:#134B5A">Temelji za školu – set vježbenica</span>
-          <span style="font-size:16px;line-height:1.5;color:#5A6D80;text-wrap:pretty">Digitalno izdanje</span>
+          <span style="font-size:12px;font-weight:800;letter-spacing:0.16em;text-transform:uppercase;color:#B07A28">Vježbenica · čitanje</span>
+          <span style="font-size:20px;font-weight:700;line-height:1.25;color:#134B5A">Grad pun priča</span>
+          <span style="font-size:16px;line-height:1.5;color:#5A6D80;text-wrap:pretty">Za niže razrede osnovne škole · digitalni PDF · 20 €<br><span style="font-size:14px">Cijena na dan prvog uvrštenja u prodaju, 14. 12. 2026.: 20,00 €</span></span>
         </span>
         <span style="display:flex;align-items:center;justify-content:space-between;gap:12px;margin:20px 28px 24px;padding-top:16px;border-top:1px solid #EFE7D6;font-size:16px;font-weight:800;color:#0E7C8B">Saznaj više <span aria-hidden="true">→</span></span>
       </a>
@@ -3183,6 +3184,7 @@ class Component extends DCLogic {
         { cat: 'SET', name: 'Temelji za školu – set vježbenica', variant: 'Digitalno izdanje', price: '39 €', img: 'https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1jpmrg44njn21q4vk77c4oipg1f.jpg', link: 'https://payhip.com/b/SVMhq', badge: true, badgeText: 'SET' },
         { cat: 'SET', name: 'Početno čitanje i pisanje + Predmat. 5–7', variant: 'Digitalni set', price: '34 €', img: 'https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1jolepr5r16uv1113b771jim7iq7.jpg', link: 'https://payhip.com/b/GKMzf', badge: true, badgeText: 'SET' },
         { cat: 'SET', name: 'Sve vježbenice – Početno + Predmat. 3–5 i 5–7', variant: 'Digitalni set', price: '45 €', img: 'https://payhip.com/cdn-cgi/image/format=auto,width=750/https://pe56d.s3.amazonaws.com/o_1joka922r12n5gj41o9g5mjcen7.png', link: 'https://payhip.com/b/L9XzU', badge: true, badgeText: 'SET' },
+        { cat: 'VJEŽBENICA', name: 'Grad pun priča', variant: 'Digitalno izdanje', price: '20 €', img: 'images/materijali/grad-pun-prica-logopedska-vjezbenica-800.webp', link: 'https://payhip.com/b/JjYAc', badge: true, badgeText: 'NOVO!' },
     ];
     const goOpremaFn = (e) => {
       if (e) { e.preventDefault(); e.stopPropagation(); }
@@ -3932,6 +3934,30 @@ class Component extends DCLogic {
      }
     }
    ]
+  },
+  {
+   "@type": "Product",
+   "name": "Grad pun priča (Digitalno izdanje)",
+   "description": "Logopedska vježbenica za razvoj tehnike čitanja, razumijevanja pročitanoga te jezičnih vještina koje podupiru razvoj čitanja. Za učenike nižih razreda osnovne škole.",
+   "image": "https://www.logopedski-centar-sano.com/images/materijali/grad-pun-prica-logopedska-vjezbenica-1055.webp",
+   "brand": {
+    "@type": "Brand",
+    "name": "Jezična penjalica"
+   },
+   "manufacturer": {
+    "@id": "https://www.logopedski-centar-sano.com/#organizacija"
+   },
+   "category": "Logopedski materijali",
+   "offers": {
+    "@type": "Offer",
+    "url": "https://payhip.com/b/JjYAc",
+    "price": "20",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/OnlineOnly",
+    "seller": {
+     "@id": "https://www.logopedski-centar-sano.com/#organizacija"
+    }
+   }
   },
   {
    "@type": "Product",
