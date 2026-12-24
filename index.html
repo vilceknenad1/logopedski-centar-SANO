@@ -726,7 +726,7 @@ window.SANO_WEBHOOK_URL = 'https://hook.eu1.make.com/sst2qnly1kedhijqybaov4uxeef
     #galerija-rail>*:nth-child(n+4){display:none!important}
     #rec-cols{max-height:430px!important}
     #rec-cols [data-rec-col="2"],#rec-cols [data-rec-col="3"]{display:none!important}
-    #faq-right>div>div:nth-child(n+5){display:none!important}
+    #faq-right:not([data-more="true"])>div>div:nth-child(n+5){display:none!important}
     #materijali-traka{display:none!important}
     #cjenik-usluga [data-cj-toggle]{display:flex!important}
     #cjenik-usluga.cj-short [data-cj-more]{display:none!important}
@@ -2008,7 +2008,7 @@ Rad se odvija u malim skupinama kroz 8 susreta, tijekom kojih djeca kroz igru i 
         <p style="font-size:16px;line-height:1.65;margin:20px 0 0;color:#5A6D80;max-width:420px">Kratki odgovori na pitanja koja roditelji najčešće postavljaju prije procjene ili početka terapije.</p>
       </div>
 
-      <div id="faq-right" style="display:flex;flex-direction:column">
+      <div id="faq-right" data-more="{{ faqMore }}" style="display:flex;flex-direction:column">
         <div style="display:flex;flex-direction:column">
 
           <div style="border-top:1px solid #e6ecf3">
