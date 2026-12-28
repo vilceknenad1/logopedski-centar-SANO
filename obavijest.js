@@ -10,7 +10,7 @@
       id: 'cestitka-2027',
       od: '2026-12-24', do: '2027-01-07',
       sek: 3,
-      ikona: '✨',
+      ikona: 'images/obavijesti/cestitka-2027.svg',
       oznaka: 'Sretni blagdani',
       naslov: 'Sretna nova 2027!',
       tekst: 'Hvala svim obiteljima na povjerenju u protekloj godini. Želimo Vam zdravu i radosnu novu godinu, punu malih koraka i velikih uspjeha.',
@@ -70,7 +70,7 @@
     var css = '#sano-ob{position:fixed;left:20px;bottom:20px;z-index:120;width:350px;max-width:calc(100vw - 40px);background:#fff;border:1px solid #E6EDF5;border-radius:22px 22px 22px 8px;box-shadow:0 18px 50px rgba(24,34,52,.22);padding:16px;display:flex;gap:14px;align-items:center;font-family:"Mulish",system-ui,sans-serif;color:#1A2E3B;opacity:0;transform:translateY(16px);transition:opacity .35s ease,transform .35s ease}' +
       '#sano-ob.on{opacity:1;transform:none}' +
       '#sano-ob img{flex:none;width:64px;height:auto;border-radius:6px;box-shadow:0 6px 14px rgba(60,50,30,.18)}' +
-      '#sano-ob .ob-i{flex:none;width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,#e7f6f8,#F6EEDF);display:flex;align-items:center;justify-content:center;font-size:30px}' +
+      '#sano-ob img.ob-i{width:64px;height:64px;border-radius:18px;box-shadow:none}' +
       '#sano-ob .ob-k{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;background:#F1E7D6;color:#42280a;padding:2px 8px;border-radius:5px}' +
       '#sano-ob strong{display:block;font-family:"Lora",Georgia,serif;font-size:18px;color:#2f3945;margin:6px 0 2px}' +
       '#sano-ob p{font-size:13px;line-height:1.45;color:#6B7A90;margin:0}' +
@@ -86,7 +86,7 @@
     box.id = 'sano-ob';
     box.setAttribute('role', 'status');
     box.innerHTML =
-      (ob.slika ? '<img src="' + esc(ob.slika) + '" alt="" width="64" height="90">' : '<span class="ob-i" aria-hidden="true">' + ob.ikona + '</span>') +
+      (ob.slika ? '<img src="' + esc(ob.slika) + '" alt="" width="64" height="90">' : '<img class="ob-i" src="' + esc(ob.ikona) + '" alt="" width="64" height="64">') +
       '<div style="min-width:0;padding-right:18px">' +
         '<span class="ob-k">' + esc(ob.oznaka) + '</span>' +
         '<strong>' + esc(ob.naslov) + '</strong>' +

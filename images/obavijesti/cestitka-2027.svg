@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#E7F6F8"/><stop offset="1" stop-color="#F6EEDF"/>
+    </linearGradient>
+    <radialGradient id="ball" cx="0.38" cy="0.35" r="0.75">
+      <stop offset="0" stop-color="#5CCAD8"/><stop offset="0.55" stop-color="#14A0B7"/><stop offset="1" stop-color="#0B6F80"/>
+    </radialGradient>
+    <linearGradient id="cap" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#C9963F"/><stop offset="0.5" stop-color="#F1D08A"/><stop offset="1" stop-color="#B9832E"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="28" fill="url(#bg)"/>
+  <!-- grančica -->
+  <path d="M8 22 C30 16 52 18 74 13 S108 10 116 6" fill="none" stroke="#5f7d52" stroke-width="3" stroke-linecap="round"/>
+  <g stroke="#7FA36E" stroke-width="2.2" stroke-linecap="round">
+    <path d="M18 20 l-5 -7 M18 20 l-2 8 M30 18 l-4 -8 M30 18 l-1 8 M42 18 l-3 -8 M42 18 l1 8 M86 11 l-2 -7 M86 11 l2 8 M98 9 l-1 -7 M98 9 l3 7 M108 7 l1 -6 M108 7 l3 6"/>
+  </g>
+  <!-- konac -->
+  <path d="M64 15 L64 37" stroke="#B9832E" stroke-width="1.6"/>
+  <!-- kugla -->
+  <circle cx="64" cy="72" r="31" fill="url(#ball)"/>
+  <path d="M35 66 Q64 78 93 66" fill="none" stroke="#F1D08A" stroke-width="3" opacity=".9"/>
+  <path d="M36 80 Q64 92 92 80" fill="none" stroke="#F1D08A" stroke-width="2" opacity=".7"/>
+  <g fill="#FFF7E6">
+    <circle cx="50" cy="72" r="2"/><circle cx="64" cy="75" r="2.4"/><circle cx="78" cy="72" r="2"/>
+  </g>
+  <ellipse cx="52" cy="57" rx="8" ry="5" fill="#fff" opacity=".35" transform="rotate(-30 52 57)"/>
+  <rect x="56" y="36" width="16" height="8" rx="2.5" fill="url(#cap)"/>
+  <!-- iskrice -->
+  <g fill="#E3A845">
+    <path d="M22 62 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z"/>
+    <path d="M102 88 l1.6 4 4 1.6 -4 1.6 -1.6 4 -1.6 -4 -4 -1.6 4 -1.6z"/>
+    <path d="M100 40 l1.2 3 3 1.2 -3 1.2 -1.2 3 -1.2 -3 -3 -1.2 3 -1.2z"/>
+  </g>
+  <circle cx="26" cy="96" r="2" fill="#14A0B7" opacity=".5"/>
+  <circle cx="16" cy="44" r="1.6" fill="#14A0B7" opacity=".45"/>
+</svg>
