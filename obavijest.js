@@ -12,7 +12,7 @@
       sek: 3,
       ikona: '✨',
       oznaka: 'Sretni blagdani',
-      naslov: 'Sretna nova 2027.!',
+      naslov: 'Sretna nova 2027!',
       tekst: 'Hvala svim obiteljima na povjerenju u protekloj godini. Želimo vam zdravu i radosnu novu godinu, punu malih koraka i velikih uspjeha.',
       potpis: 'Vaš tim Logopedskog centra SANO'
     },
